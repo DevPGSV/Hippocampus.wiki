@@ -61,3 +61,49 @@ La función del callback puede, opcionalmente, recibir un array de campos, para 
 
 Esta función debe devolver un array asociativo con 2 claves: _html_ y _title_.
 El contenido se verá en el cuerpo y la cabecera de la ventana, respectivamente.
+
+Para ampliar la funcionalidad de los módulos y facilitar la transición entre ventanas, se puede incluir un elemento html con el atributo _data-updatewindowboxservice_, dándole el valor de un identificador de ventana al que se cambiará cuando se haga clic en este elemento.
+
+Un módulo puede configurar tantos callbacks como se desee, llamando varias veces a la función _registerWindowCallback_, indicando cada vez el identificador y el nombre de la función del callback. Por ello, un módulo puede configurar varias vistas distintas, y permitir al usuario navegar entre estas vistas creando elementos con el atributo _data-updatewindowboxservice_.
+
+Para permitir una navegación más facil, se pueden añadir datos extra en forma de atributos de la forma _data-cbdata-Clave_. Clave será la clave del array de campos extra que se recibirá en la función del callback de la vista. Se pueden tener tantos valores como se desee, usando diferentes claves para cada valor.
+
+Importante: la clave deberá empezar por mayúscula. Si no es así, la primera letra se convertirá a mayúscula automaticamente.
+
+Por ejemplo:
+
+```html
+<p data-updatewindowboxservice="newview" data-cbdata-Key1="value1" data-cbdata-Key2="value2">Click to go to new view!</p>
+```
+
+### Registro de llamadas a la api
+
+Los módulos pueden capturar llamadas específicas a la api de la aplicación para procesarlas en funciones propias.
+
+Incluyendo el siguiente código en el constructor de la clase del módulo:
+
+```php
+$this->registerApiCallback('api_action', 'api_function_callback');
+```
+
+El módulo registrará la función **api_function_callback** para que procese todas las llamadas a la api con acción **api_action**.
+La función de callback deberá devolver un array con las opciones que la llamada a la api espere obtener en forma de un array en json.
+
+La función registerApiCallback admite un tercer argumento, para pasar información adicional, que luego se recibirá en la función del callback.
+
+La función del callback recibe 3 argumentos: **$identifier**, **$data** y **$cbdata**.
+
+ * **identifier**: identificador por el que esta función está procesando la llamada a la api. Es el valor del primer argumento de _registerApiCallback_. Útil si se usa una misma función para procesar varias acciones de la api.
+
+ * **$data**: los datos de la petición de la api en un array asociativo, obtenidos de $_POST.
+
+ * **$cbdata**: El contenido del tercer argumento de _registerApiCallback_.
+
+### Configuración inicial durante la instalación del módulo
+
+En ocasiones es posible que un módulo necesite ejecutar un código la primera vez que se ejecuta. Por ejemplo, para configurar alguna clave, o para crear una tabla específica en la base de datos.
+
+Para ello, los módulos tienen la posibilidad de implementar la función _setup_.
+Esta función debe ser pública y estática, ya que es llamada antes de instanciar la clase del módulo. Al ser estática, no tiene acceso a $this->hc, por lo que recibe la instancia de Hippocampus como argumento.
+
+Esta función deberá devolver true para que el módulo cargue correctamente. Si esta función falla devolviendo false, el módulo será ignorado.
