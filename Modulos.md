@@ -23,3 +23,41 @@ class ExampleModule extends HC_Module {
   }
 }
 ```
+
+Ese sería el esquema básico de un módulo que no hace nada.
+Las funcionalidades de los módulos se añadirían en el constructor y en funciones específicas dentro de la clase.
+
+
+Los módulos pueden acceder a la instancia de Hippocampus con *$this->hc*. Desde este objeto pueden obtener instancias a la base de datos, y a cualquier otra parte de la aplicación.
+
+### Añadir elementos al menú lateral
+
+Los módulos pueden implementar la función _onCreatingSidebar_, que se llamará durante el proceso de creación del menú. Recibirá un parámetro con un array de elementos. Este parámetro se pasa por referencia, por lo que el módulo podrá editar el array, añadiendo nuevos elementos o borrando los existentes.
+
+Un elemento consta de un array con 3 claves: _icon_, _text_, e _id_. En base a estos valores se creará posteriormente el elemento en el menú.
+
+El id de un elemento del menú debe ser único (se recomienda incluir el nombre del módulo como parte del id para disminuir las posibilidades de choque entre id). El id se asociará posteriormente con una de las ventanas de la vista de usuario, en la que se mostrará el contenido adecuado según el id asociado.
+
+### Añadir código en la sección _<head>_ de la página
+
+Implementando la función _onCreatingMetacode_, los módulos reciben un array por referencia con los elementos del código de la sección head de las páginas. En este array se pueden insertar elementos con referencias a archivos de javascript y de hojas de estilo. Además, se puede insertar código directamente, por ejemplo, insertando un elemento con el código entre las etiquetas _<script>_ y _</script>_.
+
+Aquí un módulo podría importar librerías o estilo css de fuentes externas, o de la propia carpeta del módulo.
+
+### Configurar contenido de las ventanas
+
+La vista principal del usuario (el **userview**) tiene un número configurable de ventanas. Su contenido se rige por un identificador.
+Los módulos pueden registrarse creando un hook que será llamado cuando el contenido de una de estas ventanas se tenga que mostrar.
+
+Para ello, en el contructor de la clase del módulo, se ejecutará el siguiente código:
+
+```php
+$this->registerWindowCallback('window_identifier', 'callback_function');
+```
+
+Siendo **window_identifier** el identifiador (por ejemplo, el id de un elemento del menú lateral), y **callback_function** un string con el nombre de una función pública presente en esa misma clase que se llamará cuando se tenga que mostrar contenido en una ventana.
+
+La función del callback puede, opcionalmente, recibir un array de campos, para personalizar más el contenido a mostrar al usuario.
+
+Esta función debe devolver un array asociativo con 2 claves: _html_ y _title_.
+El contenido se verá en el cuerpo y la cabecera de la ventana, respectivamente.
