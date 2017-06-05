@@ -2,9 +2,14 @@
 
 ## Gestión de identidad
 
+Este modulo permite al usuario visualizar todos sus datos que tenemos recogidos sobre él en nuestra base de datos, pero sin permitirle modificarlos. Algunos datos que aparecen por ahora son inventados y solo sirven para rellenar, ya que por ahora solo guardamos el nombre, el nombre de usuario y el email de cada usuario.   
 
 ## GEAportal
 
+Este modulo permite al usuario acceder a su cuenta de GEAportal de la UCM en cualquier momento.
+Funciona y se conecta usando un iframe.
+
+Una vez activado el modulo , el usuario podrá acceder de manera sencilla a GEAportal introduciendo sus datos.  
 
 ## Campus Virtual
 
