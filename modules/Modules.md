@@ -2,12 +2,11 @@
 
 ## Índice ##
 - [Gestión académica](GestionAcademica)
-- [Google](Google)
 - [Mensajería](Mensajeria)
 - [Redes sociales](RedesSociales)
 - [Aplicaciones informáticas](AplicacionesInformaticas)
 - [Servicios de la Facultad](ServiciosFacultad)
-- [Otros](Otros)
+- [Configuración](Configuration)
 
 Los módulos son el fuerte de la aplicación. Son los que ofrecen los servicios para los usuarios.
 
