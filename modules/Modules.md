@@ -2,7 +2,6 @@
 
 ## Índice ##
 - [Gestión académica](GestionAcademica)
-- [Google](Google)
 - [Mensajería](Mensajeria)
 - [Redes sociales](RedesSociales)
 - [Aplicaciones informáticas](AplicacionesInformaticas)
