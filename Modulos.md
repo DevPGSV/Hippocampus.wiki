@@ -99,6 +99,9 @@ La función del callback recibe 3 argumentos: **$identifier**, **$data** y **$cb
 
  * **$cbdata**: El contenido del tercer argumento de _registerApiCallback_.
 
+Los módulos pueden incluir código javascript con peticiones ajax que el mismo módulo procese, o simplemente capturar llamadas a la api creadas por la aplicación o por otros módulos.
+Si una llamada a la api es capturada y procesada por un módulo, no se procesará con el código por defecto.
+
 ### Configuración inicial durante la instalación del módulo
 
 En ocasiones es posible que un módulo necesite ejecutar un código la primera vez que se ejecuta. Por ejemplo, para configurar alguna clave, o para crear una tabla específica en la base de datos.
