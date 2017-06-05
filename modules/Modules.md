@@ -6,7 +6,7 @@
 - [Redes sociales](RedesSociales)
 - [Aplicaciones informáticas](AplicacionesInformaticas)
 - [Servicios de la Facultad](ServiciosFacultad)
-- [Configuración](Configuración)
+- [Configuración](Configuration)
 
 Los módulos son el fuerte de la aplicación. Son los que ofrecen los servicios para los usuarios.
 
