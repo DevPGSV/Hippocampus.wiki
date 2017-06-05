@@ -5,7 +5,6 @@
  * [Base de datos](Database)
  * [Módulos](Modules)
    * [Gestión académica](GestionAcademica)
-   * [Google](Google)
    * [Mensajería](Mensajeria)
    * [Redes sociales](RedesSociales)
    * [Aplicaciones informáticas](AplicacionesInformaticas)
