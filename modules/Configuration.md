@@ -23,3 +23,10 @@ Tras activar un módulo, el admnistrador que lo active tendrá que actualizar la
 
 
 ## ThemeManager
+
+Los administradores usarán este módulo para activar el tema.
+
+Solo puede haber un tema activado, por lo que si se intenta desmarcar un tema, no dejará. Además, cuando se active un tema se desactivarán el resto automáticamente.Por defecto está activo el tema Default.
+
+Tras activar un tema con el checkbox, la página se actualiza automáticamente y establece como activo el nuevo tema.
+
