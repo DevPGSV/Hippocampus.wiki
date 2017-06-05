@@ -1,13 +1,13 @@
 # MÓDULOS
 
 ## Índice ##
-- [Gestión académica](https://github.com/DevPGSV/Hippocampus/doc/modules/GestionAcademica.md)
-- [Google](https://github.com/DevPGSV/Hippocampus/doc/modules/Google.md)
-- [Mensajería](https://github.com/DevPGSV/Hippocampus/doc/modules/Mensajeria.md)
-- [Redes sociales](https://github.com/DevPGSV/Hippocampus/doc/modules/RedesSociales.md)
-- [Aplicaciones informáticas](https://github.com/DevPGSV/Hippocampus/doc/modules/AplicacionesInformaticas.md)
-- [Servicios de la Facultad](https://github.com/DevPGSV/Hippocampus/doc/modules/ServiciosFacultad.md)
-- [Otros](https://github.com/DevPGSV/Hippocampus/doc/modules/Otros.md)
+- [Gestión académica](modules/GestionAcademica.md)
+- [Google](modules/Google.md)
+- [Mensajería](modules/Mensajeria.md)
+- [Redes sociales](modules/RedesSociales.md)
+- [Aplicaciones informáticas](modules/AplicacionesInformaticas.md)
+- [Servicios de la Facultad](modules/ServiciosFacultad.md)
+- [Otros](modules/Otros.md)
 
 Los módulos son el fuerte de la aplicación. Son los que ofrecen los servicios para los usuarios.
 
