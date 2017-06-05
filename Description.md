@@ -33,7 +33,7 @@ Como usuario user tenemos varias funcionalidades:
 
 ![](http://imgur.com/NUH1diw.png)
 
--Podemos ver nuestro perfil de usuario y modificarlo:
+-Podemos ver nuestro perfil de usuario y modificarlo.
 
 -Y podemos salir de nuestra cuenta en cualquier momento.
 
