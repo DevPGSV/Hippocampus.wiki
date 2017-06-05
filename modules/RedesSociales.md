@@ -1,9 +1,5 @@
 # MÓDULOS > REDES SOCIALES
 
-
-## Facebook
-
-
 ## Twitter
 
 El módulo de Twitter permite a un usuario ver su timeline y navegar por los timelines y perfiles de otros usuarios sin salir de nuestra aplicación.
