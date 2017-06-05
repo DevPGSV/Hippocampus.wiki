@@ -7,6 +7,6 @@ También permite enviar un mail a la asociación pulsando el botón correspondie
 ## Cafetería
 
 Módulo que muestra la información básica sobre la cafetería de la facultad:
-+Horarios
-+Precios
-+Contacto
++ Horarios
++ Precios
++ Contacto
