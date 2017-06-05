@@ -2,8 +2,9 @@
 
 
 ![Database structure](http://i.imgur.com/5AYvGD8.png)
+[Ver imagen](http://i.imgur.com/5AYvGD8.png)
 
-### Tabla `config`:
+## Tabla `config`
 
 Usada para guardar datos de configuración en forma de clave/valor.
 
@@ -28,3 +29,13 @@ Si un módulo necesita guardar valores en formato clave/valor, se recomienda seg
 `module.[ModuleName].[ConfigVariable]`
 
 Siendo `[ConfigVariable]` la clave del valor a guardar, evitando `setup`, `module` y `enable`.
+
+## Tabla `users`
+
+## Tabla `users-1auth`
+
+## Tabla `user-sessions`
+
+## Tabla `roles`
+
+## Tabla `watchdog`
