@@ -7,7 +7,7 @@ Nuestra página cuenta con un formulario de login muy trabajado.
 
 La misma página de inicio tiene una opción de “¿Quiénes somos?” en la que se muestran los miembros del grupo que ha desarrollado el proyecto.
 
-![](http://imgur.com/ubaOPdo)
+![](http://imgur.com/ubaOPdo.png)
 
 Además, cuenta con otro enlace a la Documentación necesaria para el profesor.
 
