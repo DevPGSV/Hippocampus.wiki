@@ -1,13 +1,13 @@
 # MÓDULOS
 
 ## Índice ##
-- [Gestión académica](modules/GestionAcademica.md)
-- [Google](modules/Google.md)
-- [Mensajería](modules/Mensajeria.md)
-- [Redes sociales](modules/RedesSociales.md)
-- [Aplicaciones informáticas](modules/AplicacionesInformaticas.md)
-- [Servicios de la Facultad](modules/ServiciosFacultad.md)
-- [Otros](modules/Otros.md)
+- [Gestión académica](modules/GestionAcademica)
+- [Google](modules/Google)
+- [Mensajería](modules/Mensajeria)
+- [Redes sociales](modules/RedesSociales)
+- [Aplicaciones informáticas](modules/AplicacionesInformaticas)
+- [Servicios de la Facultad](modules/ServiciosFacultad)
+- [Otros](modules/Otros)
 
 Los módulos son el fuerte de la aplicación. Son los que ofrecen los servicios para los usuarios.
 
