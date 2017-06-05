@@ -43,3 +43,9 @@ Como usuario user tenemos varias funcionalidades:
 La funcionalidad de los usuarios admin y root es que pueden acceder al menú de administración:
 
 ![](http://imgur.com/ZUOVnM1.png)
+
+En dicho menú, el administrador podrá crear usuarios y editar usuarios.
+
+#Mapa esquemático de la navegación de la web:
+
+![](http://i.imgur.com/NQZ5BuQ.png)
