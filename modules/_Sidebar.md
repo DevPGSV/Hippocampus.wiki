@@ -10,5 +10,5 @@
    * [Redes sociales](RedesSociales)
    * [Aplicaciones informáticas](AplicacionesInformaticas)
    * [Servicios de la Facultad](ServiciosFacultad)
-   * [Otros](Otros)
+   * [Configuración](Configuration)
  * [Temas](Themes)
