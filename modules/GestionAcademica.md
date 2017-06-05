@@ -8,6 +8,12 @@
 
 ## Campus Virtual
 
+**Módulo sin implementar**
+
+La idea inicial de este módulo era conectarse, a través de la API de Moodle, a la aplicación para poder listar los cursos en los que está suscrito un usuario y todo su contenido (apuntes, cuestionarios, calificaciones, entregas...)
+
+Debido a la dificultad a la hora trabajar con la API, se intentó implementar el servicio a través de plugins externos (al igual que ocurre con el módulo Github) que permitieran la autenticación del usuario en un solo paso, pero debido a las restricciones de seguridad del campus virtual de la UCM, a la dificultad de implementación (y a no encontrarse entre los conocimientos adquiridos en la asignatura), se ha decidido no presentarlo.
+
 
 ## Biblioteca
 Un módulo que permite poder acceder a tu cuenta de la biblioteca en cualquier momento.
