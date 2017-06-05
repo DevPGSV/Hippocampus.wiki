@@ -17,7 +17,7 @@ El usuario admin tiene mismos privilegios que root, pero su rol es cambiable.
 El usuario user no puede administrar la página como los otros dos usuarios, solamente se beneficia de sus funcionalidades.
 Si entramos a la página como usuario user, tendremos la siguiente vista:
 
-![](http://imgur.com/F1II1t8)
+![](http://imgur.com/F1II1t8.png)
 
 Como usuario user tenemos varias funcionalidades:
 
@@ -25,21 +25,21 @@ Como usuario user tenemos varias funcionalidades:
 
 -Podemos cambiar cuentas columnas queremos que se muestren:
 
-![](http://imgur.com/uHOXyBN)
+![](http://imgur.com/uHOXyBN.png)
 
-![](http://imgur.com/T7pispe)
+![](http://imgur.com/T7pispe.png)
 
 -Podemos mostrar las notificaciones:
 
-![](http://imgur.com/NUH1diw)
+![](http://imgur.com/NUH1diw.png)
 
 -Podemos ver nuestro perfil de usuario y modificarlo:
 
-![](http://imgur.com/SCAzJll)
+![](http://imgur.com/SCAzJll.png)
 
 -Y podemos salir de nuestra cuenta en cualquier momento.
 
 
 La funcionalidad de los usuarios admin y root es que pueden acceder al menú de administración:
 
-![](http://imgur.com/ZUOVnM1)
+![](http://imgur.com/ZUOVnM1.png)
