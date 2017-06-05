@@ -35,8 +35,6 @@ Como usuario user tenemos varias funcionalidades:
 
 -Podemos ver nuestro perfil de usuario y modificarlo:
 
-![](http://imgur.com/SCAzJll.png)
-
 -Y podemos salir de nuestra cuenta en cualquier momento.
 
 
